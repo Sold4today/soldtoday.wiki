@@ -1,4 +1,4 @@
-Home buying season may be over; however there are still steps you can take to guarantee an expedient deal. Setting the right value and making a great early introduction are both crucial to pulling in purchasers, yet what else would you be able to do to get this show on the road in? Here are few tips to help you to [http://soldtoday.com/ sell my house for cash] – even in the offseason. 
+Home buying season may be over; however there are still steps you can take to guarantee an expedient deal. Setting the right value and making a great early introduction are both crucial to pulling in purchasers, yet what else would you be able to do to get this show on the road in? Here are few tips to help you to [sell my house for cash](http://soldtoday.com/) – even in the offseason. 
 
 Value it right from the begin. 
 
@@ -22,7 +22,7 @@ On the off chance that you have odd rooms without any undeniable part, give them
 
 Make the property simple to indicate. 
 
-The more adaptable you speak the truth visits, the more individuals will have the capacity to see you're home. Be prepared for forthcoming guests at a young hour in the morning, during the evening and on weekends, with little notice, so that you can [http://soldtoday.com/ sell my house for cash]. Additionally, go out is indicated so would-be purchasers can don't hesitate to move about without feeling like interlopers and examine the home's advantages and disadvantages sincerely. 
+The more adaptable you speak the truth visits, the more individuals will have the capacity to see you're home. Be prepared for forthcoming guests at a young hour in the morning, during the evening and on weekends, with little notice, so that you can [sell my house for cash](http://soldtoday.com/). Additionally, go out is indicated so would-be purchasers can don't hesitate to move about without feeling like interlopers and examine the home's advantages and disadvantages sincerely. 
 
 Evacuate your pets. 
 
